@@ -24,20 +24,14 @@ This is a simple Todo application with:
 
 No additional system dependencies required.
 
-## Installation
-
-### 1. Clone/Enter the repository
-
-`cd /home/pjbarnes/git/react-poc`
-
-### 2. Install dependencies for server and client
+## Install dependencies
 
 `npm install`
 
-## Running the Project
+## Run the project
 
 **Terminal 1 - Backend:**
-`npm run dev` from `server` folder
+`npm run dev` from the `server` folder
 
 **Terminal 2 - Frontend:**
 `npm run dev` from the `client` folder
