@@ -42,6 +42,29 @@ Note:
 - Both backend and frontend will auto-reload on file changes
 
 
+## Testing
+
+This project includes comprehensive unit tests for the React frontend using Jest and React Testing Library.
+
+### Running Tests
+
+```bash
+cd client
+npm run test        # Run all tests once
+npm run test:watch  # Run tests in watch mode (re-runs on file changes)
+npm run test:coverage # Run tests with coverage report
+```
+
+### Test Coverage
+
+The test suite covers:
+- Component rendering and user interactions
+- API integration with mocked axios calls
+- Error handling and loading states
+- Form validation and state management
+
+Tests are located in `client/src/App.test.jsx` and mock external dependencies for reliable, fast testing.
+
 ## More information
 
 See:
@@ -64,11 +87,12 @@ This project demonstrates key React and backend patterns:
 - **Event Handlers**: `onClick`, `onChange` for user interactions
 - **Styling**: CSS classes with `className`
 
-### Vite (`client/vite.config.js`)
-- **Pronounced "veet"** after the French word for "fast"
-- **Transpiles React code to Javascript** via Babel
-- **Fast auto-updates** similar to webpack but much faster
-- **Proxies backend requests** for development environments
+### Testing (`client/src/App.test.jsx`)
+- **Jest**: Test runner with mocking capabilities
+- **React Testing Library**: User-focused component testing
+- **Async Testing**: Handling API calls and state updates
+- **Mocking**: Isolating components from external dependencies
+- **Test Organization**: `describe` blocks and `test` cases
 
 ### Express Backend (`server/routes/todos.js`)
 - **RESTful Routes**: GET, POST, PUT, DELETE

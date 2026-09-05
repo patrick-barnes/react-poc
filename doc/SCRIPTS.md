@@ -26,4 +26,7 @@ npm run db:seed:undo:all # Undo all seeders
 npm run dev        # Run Vite dev server (http://localhost:5173)
 npm run build      # Build for production (creates `dist/` folder)
 npm run preview    # Preview production build locally
+npm run test       # Run Jest tests
+npm run test:watch # Run tests in watch mode
+npm run test:coverage # Run tests with coverage report
 ```
